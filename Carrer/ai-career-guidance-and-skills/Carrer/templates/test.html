@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Career Aptitude Test</h2>
+<p>Please answer the following questions honestly to get the best recommendation.</p>
+
+<form method="POST" class="mt-4">
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Math Score (0-100)</label>
+            <input type="number" name="math" class="form-control" required min="0" max="100">
+        </div>
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Science Score (0-100)</label>
+            <input type="number" name="science" class="form-control" required min="0" max="100">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Aptitude Test Score (0-10)</label>
+            <input type="number" name="aptitude" class="form-control" required min="0" max="10">
+        </div>
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Coding/Technical Proficiency (0-10)</label>
+            <input type="number" name="coding" class="form-control" required min="0" max="10">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Communication Skills (0-10)</label>
+            <input type="number" name="communication" class="form-control" required min="0" max="10">
+        </div>
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Primary Interest</label>
+            <select name="interest" class="form-select" required>
+                <option value="Technology">Technology</option>
+                <option value="Research">Research</option>
+                <option value="Business">Business</option>
+                <option value="Art">Art</option>
+                <option value="Finance">Finance</option>
+                <option value="Creativity">Creativity</option>
+            </select>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-lg mt-3">Get Recommendation</button>
+</form>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h2>Your Recommended Career:</h2>
+    <h1 class="display-4 text-primary fw-bold">{{ career }}</h1>
+    <p class="lead">AI Confidence Score: <strong>{{ confidence }}%</strong></p>
+
+    <div class="row mt-5">
+        <div class="col-md-6 offset-md-3">
+
+            {% if courses %}
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">Recommended Courses</div>
+                <ul class="list-group list-group-flush text-start">
+                    {% for course in courses %}
+                    <li class="list-group-item">
+                        <strong>{{ course.title }}</strong> by {{ course.provider }}
+                        <a href="{{ course.link }}" target="_blank" class="float-end btn btn-sm btn-primary">View</a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <div class="card">
+                <div class="card-header">Recommended Next Steps</div>
+                <ul class="list-group list-group-flush text-start">
+                    <li class="list-group-item">Upload your resume to see what skills you are missing.</li>
+                    <li class="list-group-item">Chat with our AI to learn more about the daily life of a {{ career }}.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">Back to Dashboard</a>
+        <a href="{{ url_for('career_test') }}" class="btn btn-outline-primary">Retake Test</a>
+    </div>
+</div>
+{% endblock %}

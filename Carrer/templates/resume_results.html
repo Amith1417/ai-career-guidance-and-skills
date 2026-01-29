@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Resume Analysis Report</h2>
+
+<div class="row mt-4">
+    <div class="col-md-8">
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">Extracted Skills</div>
+            <div class="card-body">
+                {% if analysis.extracted_skills %}
+                {% for skill in analysis.extracted_skills %}
+                <span class="badge bg-primary fs-6 me-1 mb-1">{{ skill }}</span>
+                {% endfor %}
+                {% else %}
+                <p class="text-muted">No specific technical skills detected from our database.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">Resume Summary</div>
+            <div class="card-body">
+                <p class="card-text">{{ analysis.text_summary }}</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">Recommendations</div>
+            <div class="card-body">
+                <p>Based on your profile, consider adding more projects related to your target career.</p>
+                <a href="{{ url_for('career_test') }}" class="btn btn-outline-primary w-100">Find Best Fit Career</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4">
+    <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">Back to Dashboard</a>
+</div>
+{% endblock %}

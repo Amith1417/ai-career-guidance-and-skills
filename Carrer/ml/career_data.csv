@@ -1,0 +1,1001 @@
+math_score,science_score,aptitude_score,coding_score,communication_score,interest,career
+72,72,9,8,4,Research,Data Scientist
+78,58,9,9,9,Research,Data Scientist
+70,75,7,8,1,Technology,Network Engineer
+71,77,9,8,7,Research,Data Scientist
+95,68,9,7,4,Technology,Software Engineer
+55,97,7,4,9,Creativity,Digital Marketer
+87,52,5,4,7,Finance,Chartered Accountant
+84,55,6,1,8,Finance,Chartered Accountant
+98,55,9,8,4,Research,Data Scientist
+82,50,8,2,7,Finance,Chartered Accountant
+87,73,7,7,3,Research,Data Scientist
+79,73,9,9,5,Technology,Cyber Security Analyst
+91,87,7,1,6,Business,Business Analyst
+90,77,7,1,6,Business,Business Analyst
+75,70,7,9,8,Technology,Software Engineer
+97,57,9,7,7,Technology,Cyber Security Analyst
+75,79,6,5,8,Creativity,Digital Marketer
+63,50,7,4,9,Art,Graphic Designer
+51,74,7,4,8,Creativity,Digital Marketer
+85,50,7,7,9,Technology,Network Engineer
+60,91,9,1,6,Art,Graphic Designer
+74,94,8,4,9,Creativity,Digital Marketer
+75,68,9,9,4,Technology,Network Engineer
+92,56,9,8,8,Technology,Network Engineer
+86,82,9,5,8,Creativity,Digital Marketer
+94,81,5,2,7,Business,Business Analyst
+64,77,8,1,9,Art,Graphic Designer
+92,77,9,9,7,Technology,Network Engineer
+83,61,8,8,9,Technology,Cyber Security Analyst
+69,68,6,4,8,Creativity,Digital Marketer
+50,90,8,5,3,Art,Graphic Designer
+77,53,7,7,5,Technology,Software Engineer
+87,59,7,3,9,Business,Business Analyst
+93,69,6,4,7,Business,Business Analyst
+49,56,6,5,9,Art,Graphic Designer
+74,53,5,4,1,Art,Graphic Designer
+69,55,7,3,9,Creativity,Digital Marketer
+66,58,7,5,9,Creativity,Digital Marketer
+95,64,8,9,6,Technology,Network Engineer
+77,65,9,8,4,Research,Data Scientist
+73,77,7,7,2,Technology,Network Engineer
+88,80,5,3,6,Business,Business Analyst
+90,70,8,3,9,Finance,Chartered Accountant
+52,72,6,2,2,Art,Graphic Designer
+87,60,6,1,6,Finance,Chartered Accountant
+98,83,9,8,4,Technology,Network Engineer
+45,66,5,2,8,Art,Graphic Designer
+76,55,7,9,6,Art,Graphic Designer
+75,73,8,9,7,Technology,Cyber Security Analyst
+90,62,6,2,7,Finance,Chartered Accountant
+85,59,8,8,2,Technology,Network Engineer
+65,58,7,6,9,Creativity,Digital Marketer
+80,83,6,4,8,Business,Business Analyst
+92,53,7,3,6,Business,Business Analyst
+78,91,9,9,8,Technology,Network Engineer
+68,65,9,6,9,Creativity,Digital Marketer
+85,51,5,3,9,Creativity,Digital Marketer
+52,95,5,5,8,Creativity,Digital Marketer
+90,99,8,8,9,Technology,Network Engineer
+79,72,6,5,6,Art,Graphic Designer
+88,96,9,8,9,Technology,Cyber Security Analyst
+74,79,9,4,3,Art,Graphic Designer
+93,87,6,4,7,Business,Business Analyst
+76,83,7,7,5,Technology,Cyber Security Analyst
+72,86,8,6,8,Creativity,Digital Marketer
+87,61,8,8,7,Technology,Cyber Security Analyst
+94,72,7,1,8,Business,Business Analyst
+59,73,7,9,1,Art,Graphic Designer
+77,61,9,6,9,Creativity,Digital Marketer
+74,69,7,8,8,Technology,Software Engineer
+90,62,7,9,5,Technology,Cyber Security Analyst
+40,68,7,2,4,Art,Graphic Designer
+86,77,6,1,8,Business,Business Analyst
+74,88,9,7,4,Technology,Software Engineer
+75,62,5,3,4,Art,Graphic Designer
+92,57,8,7,2,Research,Data Scientist
+81,88,6,4,9,Business,Business Analyst
+51,81,8,6,9,Creativity,Digital Marketer
+96,89,6,4,6,Business,Business Analyst
+79,97,7,7,6,Technology,Cyber Security Analyst
+75,92,8,9,3,Technology,Cyber Security Analyst
+96,50,9,7,6,Technology,Network Engineer
+53,84,7,8,8,Art,Graphic Designer
+96,51,7,8,5,Technology,Software Engineer
+87,87,5,4,7,Finance,Chartered Accountant
+98,81,6,3,8,Finance,Chartered Accountant
+94,72,9,2,8,Finance,Chartered Accountant
+78,95,8,9,6,Technology,Network Engineer
+97,76,9,9,1,Technology,Cyber Security Analyst
+76,87,8,9,9,Research,Data Scientist
+87,60,7,7,3,Technology,Network Engineer
+87,61,7,2,6,Finance,Chartered Accountant
+92,93,6,1,7,Finance,Chartered Accountant
+92,57,8,9,8,Technology,Network Engineer
+95,94,8,9,4,Technology,Cyber Security Analyst
+83,59,6,3,8,Creativity,Digital Marketer
+87,90,6,1,6,Finance,Chartered Accountant
+63,94,8,6,8,Creativity,Digital Marketer
+95,53,7,7,1,Research,Data Scientist
+93,97,7,2,9,Business,Business Analyst
+94,68,9,8,5,Technology,Software Engineer
+97,56,7,7,7,Technology,Network Engineer
+98,72,8,7,4,Technology,Network Engineer
+76,87,9,8,4,Art,Graphic Designer
+81,76,8,4,8,Creativity,Digital Marketer
+96,54,8,8,5,Research,Data Scientist
+98,51,8,4,8,Finance,Chartered Accountant
+95,96,7,4,9,Business,Business Analyst
+83,53,8,2,7,Finance,Chartered Accountant
+98,62,7,8,9,Technology,Cyber Security Analyst
+89,57,6,2,6,Finance,Chartered Accountant
+99,90,8,1,8,Business,Business Analyst
+96,78,7,8,9,Research,Data Scientist
+87,98,6,5,9,Business,Business Analyst
+82,97,7,9,1,Technology,Network Engineer
+87,93,7,3,9,Creativity,Digital Marketer
+70,93,9,8,5,Technology,Software Engineer
+86,59,5,4,6,Finance,Chartered Accountant
+64,70,5,2,1,Art,Graphic Designer
+99,94,8,8,7,Research,Data Scientist
+86,66,6,1,8,Business,Business Analyst
+88,96,9,9,7,Technology,Network Engineer
+71,53,5,2,5,Art,Graphic Designer
+43,81,7,3,1,Art,Graphic Designer
+93,79,7,7,1,Technology,Software Engineer
+90,88,8,5,6,Finance,Chartered Accountant
+79,66,9,9,5,Technology,Network Engineer
+64,68,6,6,4,Art,Graphic Designer
+92,85,5,2,7,Business,Business Analyst
+99,99,6,3,9,Finance,Chartered Accountant
+68,72,8,3,7,Art,Graphic Designer
+84,84,6,2,8,Finance,Chartered Accountant
+91,70,8,9,6,Research,Data Scientist
+81,76,7,8,8,Technology,Software Engineer
+52,64,6,3,8,Creativity,Digital Marketer
+66,98,9,3,8,Creativity,Digital Marketer
+96,65,5,1,6,Business,Business Analyst
+72,52,9,7,1,Technology,Software Engineer
+95,98,5,2,9,Business,Business Analyst
+93,62,9,7,6,Technology,Network Engineer
+70,51,9,8,4,Technology,Software Engineer
+81,75,9,9,5,Research,Data Scientist
+83,91,9,2,8,Business,Business Analyst
+45,99,7,1,6,Art,Graphic Designer
+76,51,7,6,9,Creativity,Digital Marketer
+98,77,7,7,1,Technology,Cyber Security Analyst
+88,99,8,7,3,Research,Data Scientist
+95,57,7,7,3,Technology,Cyber Security Analyst
+95,91,7,3,9,Finance,Chartered Accountant
+80,82,8,8,4,Technology,Software Engineer
+82,79,6,5,6,Business,Business Analyst
+85,65,9,3,9,Finance,Chartered Accountant
+79,96,7,9,6,Research,Data Scientist
+88,89,7,2,8,Finance,Chartered Accountant
+87,85,9,9,1,Research,Data Scientist
+76,85,9,9,8,Technology,Cyber Security Analyst
+88,92,9,9,9,Technology,Software Engineer
+70,60,7,8,6,Technology,Cyber Security Analyst
+76,89,7,8,7,Technology,Software Engineer
+92,73,9,5,8,Business,Business Analyst
+96,64,7,9,1,Research,Data Scientist
+98,67,7,9,7,Technology,Software Engineer
+66,86,6,7,7,Art,Graphic Designer
+67,57,7,1,6,Art,Graphic Designer
+74,78,7,4,1,Art,Graphic Designer
+79,58,9,8,8,Technology,Software Engineer
+83,72,6,4,6,Finance,Chartered Accountant
+87,71,7,5,6,Business,Business Analyst
+72,93,9,9,1,Research,Data Scientist
+70,87,8,7,3,Technology,Software Engineer
+82,76,8,9,2,Research,Data Scientist
+73,73,9,9,5,Technology,Software Engineer
+87,83,8,5,8,Business,Business Analyst
+86,96,7,5,7,Finance,Chartered Accountant
+91,83,9,5,9,Business,Business Analyst
+81,68,9,8,6,Technology,Software Engineer
+99,77,7,8,4,Technology,Cyber Security Analyst
+97,74,7,8,4,Technology,Network Engineer
+90,57,6,1,8,Finance,Chartered Accountant
+73,59,7,8,6,Technology,Software Engineer
+75,61,7,7,5,Technology,Network Engineer
+70,82,9,8,5,Technology,Software Engineer
+82,92,9,9,8,Technology,Software Engineer
+84,51,8,7,9,Technology,Cyber Security Analyst
+91,74,9,3,9,Business,Business Analyst
+78,68,7,9,5,Technology,Software Engineer
+88,57,9,9,4,Research,Data Scientist
+74,83,8,8,7,Technology,Network Engineer
+51,66,9,5,4,Art,Graphic Designer
+76,50,9,9,5,Technology,Cyber Security Analyst
+51,60,9,8,8,Art,Graphic Designer
+91,80,6,4,6,Business,Business Analyst
+77,84,8,7,6,Technology,Cyber Security Analyst
+82,94,8,7,4,Technology,Cyber Security Analyst
+86,79,7,7,6,Technology,Cyber Security Analyst
+91,83,7,5,6,Business,Business Analyst
+90,96,7,1,9,Finance,Chartered Accountant
+75,80,8,7,7,Technology,Software Engineer
+94,94,8,9,7,Technology,Network Engineer
+51,94,7,5,9,Creativity,Digital Marketer
+94,55,6,4,6,Business,Business Analyst
+96,88,7,9,4,Technology,Network Engineer
+77,96,7,9,5,Research,Data Scientist
+94,89,7,9,2,Technology,Cyber Security Analyst
+97,71,9,7,7,Technology,Software Engineer
+93,69,9,9,4,Technology,Software Engineer
+54,80,7,1,2,Art,Graphic Designer
+84,73,9,7,8,Technology,Cyber Security Analyst
+68,77,8,4,8,Creativity,Digital Marketer
+97,79,7,8,3,Research,Data Scientist
+97,68,8,9,3,Technology,Software Engineer
+70,57,8,8,8,Technology,Cyber Security Analyst
+76,66,5,6,8,Creativity,Digital Marketer
+97,65,6,3,8,Creativity,Digital Marketer
+96,65,6,4,6,Business,Business Analyst
+98,95,9,5,6,Business,Business Analyst
+90,96,9,1,7,Finance,Chartered Accountant
+61,87,5,4,8,Creativity,Digital Marketer
+86,83,8,9,7,Technology,Software Engineer
+97,55,7,2,7,Business,Business Analyst
+98,54,6,3,8,Finance,Chartered Accountant
+91,73,7,8,2,Technology,Cyber Security Analyst
+84,87,8,7,1,Technology,Software Engineer
+99,61,8,2,8,Finance,Chartered Accountant
+82,72,9,5,6,Finance,Chartered Accountant
+98,90,5,5,7,Finance,Chartered Accountant
+90,62,8,9,5,Technology,Cyber Security Analyst
+87,98,7,6,8,Creativity,Digital Marketer
+92,93,7,7,3,Technology,Cyber Security Analyst
+58,71,7,6,1,Art,Graphic Designer
+99,73,9,7,8,Technology,Software Engineer
+90,74,6,3,9,Finance,Chartered Accountant
+76,77,7,8,8,Technology,Software Engineer
+80,63,8,5,7,Business,Business Analyst
+88,97,7,7,6,Technology,Software Engineer
+82,58,7,4,6,Business,Business Analyst
+94,81,8,7,8,Research,Data Scientist
+41,79,6,9,6,Art,Graphic Designer
+82,53,8,9,1,Research,Data Scientist
+91,64,7,7,1,Technology,Cyber Security Analyst
+84,75,5,5,8,Business,Business Analyst
+63,57,9,5,9,Creativity,Digital Marketer
+98,96,8,1,6,Business,Business Analyst
+86,58,8,9,2,Technology,Network Engineer
+84,95,7,2,9,Business,Business Analyst
+97,95,8,9,5,Research,Data Scientist
+70,59,8,9,3,Technology,Cyber Security Analyst
+50,65,9,4,9,Art,Graphic Designer
+91,91,8,9,4,Research,Data Scientist
+60,84,9,4,5,Art,Graphic Designer
+92,90,8,7,4,Technology,Network Engineer
+97,58,8,3,9,Creativity,Digital Marketer
+84,55,9,9,1,Technology,Cyber Security Analyst
+89,55,5,5,8,Finance,Chartered Accountant
+41,50,5,5,1,Art,Graphic Designer
+40,62,8,9,9,Art,Graphic Designer
+71,74,8,8,1,Technology,Cyber Security Analyst
+87,61,7,7,3,Research,Data Scientist
+99,68,9,1,6,Business,Business Analyst
+74,56,7,7,5,Technology,Network Engineer
+79,81,9,8,8,Technology,Network Engineer
+87,52,9,9,9,Research,Data Scientist
+82,67,9,9,9,Research,Data Scientist
+56,89,9,3,8,Creativity,Digital Marketer
+96,73,6,2,9,Finance,Chartered Accountant
+75,91,7,5,8,Creativity,Digital Marketer
+93,78,5,4,9,Finance,Chartered Accountant
+74,78,8,7,5,Technology,Cyber Security Analyst
+93,73,7,6,8,Creativity,Digital Marketer
+92,62,6,6,9,Creativity,Digital Marketer
+88,72,8,8,9,Technology,Network Engineer
+84,64,9,9,3,Technology,Network Engineer
+98,80,9,9,8,Research,Data Scientist
+95,62,9,7,3,Technology,Software Engineer
+84,51,9,9,4,Technology,Cyber Security Analyst
+87,68,7,8,3,Technology,Software Engineer
+67,86,5,6,4,Art,Graphic Designer
+50,94,8,4,9,Creativity,Digital Marketer
+74,56,8,8,8,Technology,Software Engineer
+53,55,6,4,6,Art,Graphic Designer
+83,72,8,9,4,Technology,Network Engineer
+84,74,7,9,9,Technology,Network Engineer
+97,57,9,2,8,Finance,Chartered Accountant
+82,98,7,2,7,Finance,Chartered Accountant
+94,69,8,4,6,Finance,Chartered Accountant
+76,72,9,5,8,Creativity,Digital Marketer
+87,85,8,9,8,Technology,Network Engineer
+79,74,8,3,9,Creativity,Digital Marketer
+94,72,9,1,8,Finance,Chartered Accountant
+96,84,8,5,9,Finance,Chartered Accountant
+84,61,6,2,9,Finance,Chartered Accountant
+64,96,7,1,8,Art,Graphic Designer
+98,83,7,9,8,Technology,Software Engineer
+51,55,9,9,8,Art,Graphic Designer
+69,52,5,5,2,Art,Graphic Designer
+89,64,5,5,9,Creativity,Digital Marketer
+78,95,6,3,8,Creativity,Digital Marketer
+86,57,8,9,3,Technology,Cyber Security Analyst
+98,65,9,7,8,Technology,Network Engineer
+89,72,8,9,7,Technology,Network Engineer
+89,97,9,4,6,Business,Business Analyst
+92,71,8,9,2,Technology,Cyber Security Analyst
+98,53,7,1,7,Business,Business Analyst
+96,86,9,4,9,Business,Business Analyst
+74,63,9,9,2,Technology,Cyber Security Analyst
+85,58,9,4,6,Business,Business Analyst
+98,93,8,8,7,Research,Data Scientist
+90,86,7,7,2,Technology,Cyber Security Analyst
+98,76,9,9,7,Technology,Software Engineer
+86,91,8,7,7,Technology,Network Engineer
+67,99,7,4,4,Art,Graphic Designer
+90,51,9,3,6,Business,Business Analyst
+78,87,8,9,6,Research,Data Scientist
+98,57,6,5,9,Business,Business Analyst
+81,59,9,7,9,Technology,Software Engineer
+95,98,9,8,6,Research,Data Scientist
+78,64,8,7,6,Technology,Network Engineer
+91,84,8,9,9,Technology,Network Engineer
+82,52,7,7,6,Technology,Software Engineer
+43,69,9,7,3,Art,Graphic Designer
+84,82,8,8,4,Technology,Network Engineer
+73,97,8,7,3,Technology,Network Engineer
+81,54,8,5,7,Business,Business Analyst
+94,61,9,7,5,Technology,Software Engineer
+74,89,9,9,6,Technology,Software Engineer
+73,84,8,7,5,Technology,Network Engineer
+99,84,8,6,9,Creativity,Digital Marketer
+91,64,7,5,9,Finance,Chartered Accountant
+64,65,8,3,7,Art,Graphic Designer
+90,81,8,1,8,Finance,Chartered Accountant
+65,79,6,7,9,Art,Graphic Designer
+65,92,7,5,9,Creativity,Digital Marketer
+98,56,9,7,2,Technology,Network Engineer
+91,75,7,9,1,Technology,Network Engineer
+91,56,9,9,8,Technology,Software Engineer
+53,70,9,2,5,Art,Graphic Designer
+60,72,8,6,9,Creativity,Digital Marketer
+91,68,8,3,8,Creativity,Digital Marketer
+87,95,6,1,6,Business,Business Analyst
+81,96,7,9,4,Research,Data Scientist
+85,72,7,4,6,Finance,Chartered Accountant
+97,98,8,3,9,Business,Business Analyst
+81,60,7,9,4,Technology,Software Engineer
+81,88,9,4,9,Creativity,Digital Marketer
+89,53,9,4,9,Finance,Chartered Accountant
+83,84,6,4,7,Business,Business Analyst
+86,77,9,9,1,Technology,Network Engineer
+83,80,7,8,3,Technology,Network Engineer
+90,94,7,9,8,Research,Data Scientist
+88,77,6,4,9,Creativity,Digital Marketer
+89,81,7,7,6,Technology,Software Engineer
+47,70,9,7,5,Art,Graphic Designer
+90,92,5,3,7,Finance,Chartered Accountant
+86,81,9,9,9,Technology,Network Engineer
+69,65,6,3,8,Creativity,Digital Marketer
+64,82,7,7,6,Art,Graphic Designer
+54,72,8,3,3,Art,Graphic Designer
+92,98,8,8,3,Technology,Cyber Security Analyst
+96,70,8,3,9,Creativity,Digital Marketer
+76,74,9,8,9,Technology,Software Engineer
+86,91,5,3,9,Creativity,Digital Marketer
+93,75,9,9,8,Technology,Software Engineer
+72,96,5,3,8,Creativity,Digital Marketer
+93,83,8,8,7,Technology,Software Engineer
+88,57,7,8,2,Research,Data Scientist
+91,97,9,9,4,Technology,Software Engineer
+81,78,9,7,2,Research,Data Scientist
+96,54,8,7,6,Technology,Software Engineer
+82,57,7,5,9,Business,Business Analyst
+88,51,9,1,7,Finance,Chartered Accountant
+63,66,8,3,8,Creativity,Digital Marketer
+83,58,8,8,7,Technology,Cyber Security Analyst
+81,97,5,4,9,Business,Business Analyst
+76,55,8,8,4,Technology,Cyber Security Analyst
+44,90,5,1,4,Art,Graphic Designer
+84,63,6,1,9,Finance,Chartered Accountant
+77,62,9,7,3,Research,Data Scientist
+83,78,6,3,9,Creativity,Digital Marketer
+98,90,7,2,6,Finance,Chartered Accountant
+99,67,8,5,8,Finance,Chartered Accountant
+91,55,9,7,2,Technology,Network Engineer
+96,63,8,9,7,Technology,Software Engineer
+86,75,6,4,6,Business,Business Analyst
+96,69,9,3,6,Business,Business Analyst
+73,83,5,5,8,Creativity,Digital Marketer
+91,88,9,7,9,Research,Data Scientist
+90,85,8,4,8,Business,Business Analyst
+77,77,8,8,3,Research,Data Scientist
+63,86,6,6,2,Art,Graphic Designer
+94,70,6,1,9,Finance,Chartered Accountant
+83,50,8,7,7,Research,Data Scientist
+90,51,8,5,8,Creativity,Digital Marketer
+72,97,7,9,9,Technology,Network Engineer
+71,90,6,4,9,Creativity,Digital Marketer
+89,77,8,4,8,Creativity,Digital Marketer
+88,57,9,9,9,Research,Data Scientist
+54,51,8,6,7,Art,Graphic Designer
+73,59,7,9,1,Technology,Cyber Security Analyst
+83,56,8,9,9,Technology,Cyber Security Analyst
+84,55,7,9,3,Research,Data Scientist
+99,63,5,2,9,Business,Business Analyst
+95,54,8,7,7,Research,Data Scientist
+71,98,8,5,8,Art,Graphic Designer
+90,55,6,4,7,Business,Business Analyst
+47,85,5,6,5,Art,Graphic Designer
+93,78,8,7,1,Research,Data Scientist
+85,57,9,3,9,Finance,Chartered Accountant
+92,61,7,9,5,Technology,Software Engineer
+81,61,7,8,1,Technology,Software Engineer
+99,97,8,1,9,Business,Business Analyst
+78,59,7,7,4,Technology,Software Engineer
+77,89,7,5,7,Art,Graphic Designer
+62,91,9,6,9,Creativity,Digital Marketer
+97,62,7,9,4,Technology,Network Engineer
+96,89,6,3,8,Finance,Chartered Accountant
+76,76,7,9,2,Technology,Software Engineer
+80,54,9,2,8,Business,Business Analyst
+91,96,7,8,3,Technology,Network Engineer
+92,92,7,3,8,Finance,Chartered Accountant
+66,73,8,5,6,Art,Graphic Designer
+74,68,7,8,7,Technology,Network Engineer
+93,74,7,9,7,Research,Data Scientist
+82,60,7,1,6,Business,Business Analyst
+87,67,9,9,6,Technology,Cyber Security Analyst
+44,52,9,6,4,Art,Graphic Designer
+99,74,7,8,4,Research,Data Scientist
+85,88,8,8,7,Research,Data Scientist
+80,85,8,9,6,Technology,Software Engineer
+92,59,8,8,7,Technology,Cyber Security Analyst
+98,65,9,5,9,Finance,Chartered Accountant
+67,73,5,5,9,Creativity,Digital Marketer
+40,97,5,5,5,Art,Graphic Designer
+93,63,9,7,4,Technology,Software Engineer
+91,53,7,1,7,Business,Business Analyst
+95,86,9,9,1,Technology,Software Engineer
+93,82,9,8,6,Technology,Software Engineer
+82,83,5,2,8,Finance,Chartered Accountant
+89,50,8,8,2,Technology,Software Engineer
+74,86,7,3,9,Creativity,Digital Marketer
+84,94,9,7,2,Technology,Network Engineer
+92,58,9,8,6,Technology,Cyber Security Analyst
+78,67,9,9,2,Research,Data Scientist
+57,67,6,9,1,Art,Graphic Designer
+94,58,5,2,9,Business,Business Analyst
+96,62,6,5,6,Business,Business Analyst
+81,59,9,7,6,Technology,Network Engineer
+83,62,7,7,1,Research,Data Scientist
+93,79,7,3,8,Business,Business Analyst
+76,80,9,8,6,Technology,Network Engineer
+93,71,9,9,5,Technology,Cyber Security Analyst
+71,85,8,7,2,Technology,Cyber Security Analyst
+59,56,6,4,3,Art,Graphic Designer
+79,67,7,9,1,Technology,Network Engineer
+99,52,5,1,6,Finance,Chartered Accountant
+82,72,7,9,9,Technology,Network Engineer
+83,52,8,1,9,Finance,Chartered Accountant
+97,95,9,3,8,Finance,Chartered Accountant
+80,64,8,7,4,Technology,Cyber Security Analyst
+86,70,7,4,8,Finance,Chartered Accountant
+75,69,9,4,9,Creativity,Digital Marketer
+87,88,9,7,6,Technology,Cyber Security Analyst
+78,54,7,7,4,Research,Data Scientist
+75,99,8,9,1,Technology,Software Engineer
+83,54,8,9,9,Technology,Software Engineer
+82,80,9,8,9,Research,Data Scientist
+84,53,8,3,6,Business,Business Analyst
+99,78,7,8,7,Technology,Network Engineer
+84,93,8,9,4,Technology,Cyber Security Analyst
+91,56,8,9,7,Research,Data Scientist
+89,83,7,4,6,Finance,Chartered Accountant
+73,92,9,8,1,Technology,Network Engineer
+71,50,8,7,6,Research,Data Scientist
+73,77,9,7,2,Technology,Software Engineer
+72,90,6,1,5,Art,Graphic Designer
+93,84,8,9,7,Research,Data Scientist
+88,93,9,8,8,Technology,Software Engineer
+74,61,5,5,6,Art,Graphic Designer
+97,85,9,8,1,Technology,Software Engineer
+75,94,6,6,8,Creativity,Digital Marketer
+63,94,8,9,3,Art,Graphic Designer
+56,53,6,6,8,Creativity,Digital Marketer
+72,63,8,8,1,Research,Data Scientist
+90,51,5,4,9,Business,Business Analyst
+82,64,5,1,9,Business,Business Analyst
+76,56,7,8,6,Research,Data Scientist
+78,58,8,4,8,Creativity,Digital Marketer
+81,69,6,4,6,Business,Business Analyst
+75,56,9,4,3,Art,Graphic Designer
+66,63,9,7,4,Art,Graphic Designer
+95,70,9,7,8,Technology,Network Engineer
+93,52,8,2,9,Finance,Chartered Accountant
+88,99,7,2,8,Finance,Chartered Accountant
+99,93,8,5,9,Business,Business Analyst
+97,90,8,8,8,Technology,Network Engineer
+82,88,9,4,8,Business,Business Analyst
+93,91,6,4,6,Business,Business Analyst
+94,67,5,1,8,Business,Business Analyst
+72,68,5,7,3,Art,Graphic Designer
+99,90,8,4,7,Business,Business Analyst
+88,84,7,4,7,Business,Business Analyst
+92,61,9,6,8,Creativity,Digital Marketer
+94,64,7,8,1,Technology,Software Engineer
+86,80,8,4,9,Business,Business Analyst
+78,52,8,9,7,Technology,Software Engineer
+87,54,8,8,8,Technology,Cyber Security Analyst
+84,56,5,2,9,Business,Business Analyst
+84,68,7,7,3,Technology,Cyber Security Analyst
+86,52,8,3,7,Business,Business Analyst
+81,51,7,9,4,Technology,Cyber Security Analyst
+98,66,8,3,7,Finance,Chartered Accountant
+77,89,8,8,6,Technology,Network Engineer
+81,73,8,8,1,Research,Data Scientist
+90,89,9,4,6,Business,Business Analyst
+70,98,7,8,1,Technology,Cyber Security Analyst
+90,52,7,6,8,Creativity,Digital Marketer
+85,99,5,4,8,Finance,Chartered Accountant
+81,72,8,9,1,Technology,Cyber Security Analyst
+84,91,9,8,8,Technology,Cyber Security Analyst
+51,92,5,1,3,Art,Graphic Designer
+80,84,8,7,6,Research,Data Scientist
+77,68,8,2,8,Art,Graphic Designer
+83,73,6,4,8,Business,Business Analyst
+63,90,7,4,9,Creativity,Digital Marketer
+81,56,8,9,8,Technology,Network Engineer
+83,61,7,7,6,Technology,Cyber Security Analyst
+60,62,8,4,9,Creativity,Digital Marketer
+72,61,7,9,1,Technology,Network Engineer
+92,78,5,5,8,Creativity,Digital Marketer
+89,54,6,3,6,Business,Business Analyst
+75,96,7,7,5,Research,Data Scientist
+79,89,7,9,5,Research,Data Scientist
+51,88,8,8,1,Art,Graphic Designer
+60,86,5,4,9,Creativity,Digital Marketer
+83,71,9,7,5,Research,Data Scientist
+83,60,9,9,5,Research,Data Scientist
+45,98,5,9,4,Art,Graphic Designer
+90,52,8,7,1,Technology,Cyber Security Analyst
+94,87,7,7,6,Research,Data Scientist
+97,90,7,3,6,Finance,Chartered Accountant
+61,80,6,9,4,Art,Graphic Designer
+73,59,5,2,7,Art,Graphic Designer
+61,98,6,7,1,Art,Graphic Designer
+70,65,7,8,3,Technology,Software Engineer
+95,95,9,6,8,Creativity,Digital Marketer
+90,57,7,9,2,Technology,Cyber Security Analyst
+86,72,8,7,5,Technology,Network Engineer
+97,63,7,7,3,Technology,Cyber Security Analyst
+78,80,6,3,8,Creativity,Digital Marketer
+87,55,7,8,8,Technology,Network Engineer
+77,61,9,8,3,Technology,Software Engineer
+74,73,9,9,2,Technology,Cyber Security Analyst
+87,71,7,9,4,Technology,Cyber Security Analyst
+83,67,9,8,9,Technology,Network Engineer
+96,88,8,3,8,Finance,Chartered Accountant
+49,72,5,8,9,Art,Graphic Designer
+73,83,9,5,9,Creativity,Digital Marketer
+53,65,8,4,8,Creativity,Digital Marketer
+99,72,5,3,6,Business,Business Analyst
+95,74,7,8,2,Research,Data Scientist
+71,59,8,8,6,Technology,Cyber Security Analyst
+69,76,5,5,1,Art,Graphic Designer
+67,74,9,6,8,Creativity,Digital Marketer
+71,92,8,8,6,Technology,Software Engineer
+85,52,6,2,7,Finance,Chartered Accountant
+77,97,8,6,8,Creativity,Digital Marketer
+90,52,7,7,4,Technology,Cyber Security Analyst
+57,73,7,6,8,Creativity,Digital Marketer
+72,98,7,8,6,Technology,Cyber Security Analyst
+87,64,9,7,2,Research,Data Scientist
+83,55,7,8,7,Technology,Network Engineer
+96,78,7,8,9,Technology,Software Engineer
+93,57,6,2,6,Business,Business Analyst
+81,56,9,7,8,Technology,Software Engineer
+71,62,7,9,3,Technology,Cyber Security Analyst
+96,88,8,9,5,Technology,Software Engineer
+93,52,7,7,8,Research,Data Scientist
+97,86,7,9,5,Technology,Cyber Security Analyst
+76,68,7,9,4,Technology,Software Engineer
+80,87,8,9,8,Technology,Cyber Security Analyst
+78,53,7,8,5,Research,Data Scientist
+91,69,8,9,2,Technology,Cyber Security Analyst
+90,85,9,9,5,Research,Data Scientist
+74,56,9,7,6,Research,Data Scientist
+87,52,6,4,8,Finance,Chartered Accountant
+84,62,8,3,7,Finance,Chartered Accountant
+76,87,7,6,8,Art,Graphic Designer
+93,56,7,5,8,Creativity,Digital Marketer
+79,61,7,8,6,Technology,Cyber Security Analyst
+74,83,7,3,8,Creativity,Digital Marketer
+84,78,9,7,7,Technology,Network Engineer
+70,85,7,7,5,Art,Graphic Designer
+71,95,7,7,9,Research,Data Scientist
+75,87,8,7,7,Technology,Cyber Security Analyst
+57,71,7,3,8,Creativity,Digital Marketer
+87,58,8,2,6,Business,Business Analyst
+97,56,9,1,8,Business,Business Analyst
+87,83,5,6,8,Creativity,Digital Marketer
+87,61,7,9,9,Research,Data Scientist
+86,82,9,2,8,Business,Business Analyst
+93,99,9,7,8,Technology,Software Engineer
+77,99,6,3,5,Art,Graphic Designer
+76,90,8,8,3,Art,Graphic Designer
+81,63,7,5,9,Business,Business Analyst
+97,57,9,9,5,Technology,Cyber Security Analyst
+97,82,8,8,2,Research,Data Scientist
+90,92,9,7,2,Research,Data Scientist
+83,55,5,5,7,Business,Business Analyst
+92,72,7,5,9,Creativity,Digital Marketer
+76,73,7,8,4,Research,Data Scientist
+88,67,8,9,8,Technology,Cyber Security Analyst
+73,56,9,8,5,Technology,Network Engineer
+77,53,9,9,6,Technology,Cyber Security Analyst
+91,54,9,8,4,Technology,Cyber Security Analyst
+81,55,8,2,9,Business,Business Analyst
+53,51,6,9,6,Art,Graphic Designer
+59,72,9,3,8,Creativity,Digital Marketer
+75,90,7,7,8,Technology,Network Engineer
+92,56,9,2,7,Business,Business Analyst
+74,66,6,6,4,Art,Graphic Designer
+90,90,7,1,9,Finance,Chartered Accountant
+71,92,9,9,6,Technology,Network Engineer
+83,82,7,1,7,Business,Business Analyst
+90,99,7,9,7,Technology,Cyber Security Analyst
+81,53,8,3,8,Business,Business Analyst
+92,95,7,9,6,Technology,Software Engineer
+81,86,9,9,3,Research,Data Scientist
+88,72,7,2,8,Business,Business Analyst
+91,72,9,9,9,Technology,Network Engineer
+59,56,5,1,5,Art,Graphic Designer
+94,68,8,8,1,Technology,Software Engineer
+88,57,7,5,8,Finance,Chartered Accountant
+87,52,9,8,5,Technology,Software Engineer
+49,64,7,2,3,Art,Graphic Designer
+96,74,8,8,6,Technology,Network Engineer
+88,61,7,9,1,Research,Data Scientist
+55,71,8,1,5,Art,Graphic Designer
+94,71,7,7,9,Technology,Network Engineer
+93,56,7,7,8,Technology,Cyber Security Analyst
+99,94,7,9,2,Technology,Network Engineer
+86,88,9,4,9,Business,Business Analyst
+51,58,9,8,5,Art,Graphic Designer
+66,58,6,5,8,Creativity,Digital Marketer
+93,90,6,4,7,Finance,Chartered Accountant
+96,64,7,2,9,Business,Business Analyst
+48,89,6,6,9,Art,Graphic Designer
+87,83,8,7,1,Technology,Network Engineer
+95,76,7,9,2,Technology,Software Engineer
+94,96,6,6,8,Creativity,Digital Marketer
+99,58,7,8,3,Technology,Cyber Security Analyst
+87,54,9,3,9,Finance,Chartered Accountant
+44,61,6,2,6,Art,Graphic Designer
+93,56,5,5,9,Finance,Chartered Accountant
+87,63,8,2,9,Business,Business Analyst
+73,57,9,8,8,Technology,Network Engineer
+84,62,8,8,7,Technology,Network Engineer
+92,54,9,4,9,Finance,Chartered Accountant
+93,88,6,1,6,Business,Business Analyst
+82,81,9,8,4,Technology,Cyber Security Analyst
+93,91,8,8,9,Technology,Cyber Security Analyst
+86,98,7,1,6,Business,Business Analyst
+81,63,8,7,1,Technology,Cyber Security Analyst
+84,58,7,3,7,Business,Business Analyst
+85,79,8,7,6,Research,Data Scientist
+88,67,9,3,6,Business,Business Analyst
+80,82,9,9,5,Technology,Network Engineer
+61,54,8,3,9,Creativity,Digital Marketer
+85,84,8,8,4,Technology,Cyber Security Analyst
+73,51,8,9,1,Technology,Network Engineer
+58,52,9,3,8,Creativity,Digital Marketer
+64,97,9,3,8,Creativity,Digital Marketer
+93,75,8,7,9,Technology,Software Engineer
+98,80,9,8,3,Research,Data Scientist
+43,57,6,8,7,Art,Graphic Designer
+80,56,8,5,6,Finance,Chartered Accountant
+81,91,9,9,4,Research,Data Scientist
+82,84,5,1,7,Business,Business Analyst
+86,78,8,8,4,Technology,Cyber Security Analyst
+97,66,9,7,4,Technology,Network Engineer
+94,77,8,9,8,Research,Data Scientist
+84,87,5,1,6,Business,Business Analyst
+85,62,8,8,5,Technology,Cyber Security Analyst
+88,72,7,8,5,Technology,Network Engineer
+61,98,9,3,9,Creativity,Digital Marketer
+71,66,8,1,4,Art,Graphic Designer
+84,72,9,3,7,Business,Business Analyst
+77,76,9,9,9,Research,Data Scientist
+99,96,7,1,8,Finance,Chartered Accountant
+77,75,9,9,2,Technology,Software Engineer
+85,89,7,9,3,Research,Data Scientist
+92,61,9,8,5,Technology,Software Engineer
+80,74,8,9,4,Technology,Cyber Security Analyst
+60,77,6,9,9,Art,Graphic Designer
+67,54,5,6,1,Art,Graphic Designer
+74,54,8,7,7,Technology,Cyber Security Analyst
+77,66,9,9,6,Technology,Network Engineer
+80,62,6,4,7,Business,Business Analyst
+86,55,5,3,8,Creativity,Digital Marketer
+84,78,6,2,7,Finance,Chartered Accountant
+84,85,7,7,9,Technology,Network Engineer
+69,65,5,8,5,Art,Graphic Designer
+87,78,7,3,8,Business,Business Analyst
+82,78,7,3,9,Creativity,Digital Marketer
+58,71,9,1,3,Art,Graphic Designer
+85,85,6,5,9,Business,Business Analyst
+77,75,9,9,3,Technology,Software Engineer
+75,83,9,9,5,Technology,Software Engineer
+99,84,7,7,9,Research,Data Scientist
+84,99,7,1,9,Finance,Chartered Accountant
+73,75,7,8,7,Research,Data Scientist
+84,66,8,2,8,Finance,Chartered Accountant
+73,97,9,7,9,Technology,Network Engineer
+94,72,5,5,8,Business,Business Analyst
+83,63,8,7,4,Research,Data Scientist
+95,84,7,9,6,Technology,Network Engineer
+74,77,9,9,9,Technology,Cyber Security Analyst
+92,95,7,2,8,Business,Business Analyst
+75,75,8,7,4,Technology,Network Engineer
+62,79,7,6,8,Creativity,Digital Marketer
+71,80,8,9,7,Technology,Cyber Security Analyst
+63,57,8,4,9,Creativity,Digital Marketer
+95,78,6,6,8,Creativity,Digital Marketer
+68,70,5,4,1,Art,Graphic Designer
+96,58,8,4,8,Finance,Chartered Accountant
+86,95,8,9,9,Technology,Network Engineer
+71,93,8,7,6,Technology,Network Engineer
+86,93,9,6,8,Creativity,Digital Marketer
+88,82,8,7,5,Technology,Cyber Security Analyst
+93,88,6,1,8,Business,Business Analyst
+93,58,8,5,6,Finance,Chartered Accountant
+85,63,7,5,9,Creativity,Digital Marketer
+55,60,7,2,5,Art,Graphic Designer
+70,89,5,4,9,Art,Graphic Designer
+94,88,8,3,6,Business,Business Analyst
+90,65,9,5,6,Business,Business Analyst
+72,59,7,7,4,Technology,Network Engineer
+89,77,7,8,4,Research,Data Scientist
+86,83,8,7,1,Technology,Software Engineer
+94,53,9,9,2,Technology,Network Engineer
+96,56,9,8,3,Technology,Cyber Security Analyst
+85,86,9,7,8,Technology,Cyber Security Analyst
+86,68,7,8,7,Technology,Cyber Security Analyst
+84,54,8,9,9,Technology,Software Engineer
+97,59,8,4,9,Business,Business Analyst
+89,95,8,7,4,Research,Data Scientist
+89,89,5,4,9,Finance,Chartered Accountant
+75,91,9,8,4,Research,Data Scientist
+65,56,7,6,5,Art,Graphic Designer
+99,52,8,5,6,Finance,Chartered Accountant
+41,83,6,6,5,Art,Graphic Designer
+91,74,7,8,2,Technology,Software Engineer
+81,83,8,8,7,Technology,Cyber Security Analyst
+97,63,5,3,9,Business,Business Analyst
+93,78,7,8,8,Research,Data Scientist
+83,70,6,5,8,Business,Business Analyst
+77,76,9,7,9,Art,Graphic Designer
+74,68,9,8,1,Research,Data Scientist
+76,77,7,8,6,Technology,Software Engineer
+73,65,7,9,8,Research,Data Scientist
+73,86,9,9,7,Technology,Network Engineer
+96,96,9,7,1,Research,Data Scientist
+89,82,7,8,8,Technology,Network Engineer
+84,94,8,3,7,Business,Business Analyst
+98,82,6,3,9,Business,Business Analyst
+52,74,7,5,6,Art,Graphic Designer
+76,55,8,4,9,Creativity,Digital Marketer
+58,82,9,6,5,Art,Graphic Designer
+71,79,7,9,8,Research,Data Scientist
+83,56,7,7,6,Technology,Software Engineer
+95,81,5,6,9,Creativity,Digital Marketer
+78,88,7,9,4,Technology,Cyber Security Analyst
+55,57,6,6,8,Creativity,Digital Marketer
+84,62,9,2,7,Business,Business Analyst
+71,53,7,7,6,Technology,Cyber Security Analyst
+85,86,9,9,9,Technology,Software Engineer
+85,57,9,7,4,Research,Data Scientist
+71,88,9,9,3,Technology,Network Engineer
+74,71,5,8,4,Art,Graphic Designer
+68,79,9,4,7,Art,Graphic Designer
+97,91,7,8,5,Research,Data Scientist
+78,67,6,6,9,Creativity,Digital Marketer
+83,88,7,9,3,Research,Data Scientist
+82,79,9,5,6,Finance,Chartered Accountant
+68,71,7,6,8,Creativity,Digital Marketer
+91,68,7,7,4,Research,Data Scientist
+75,93,9,9,4,Technology,Cyber Security Analyst
+95,50,5,2,8,Finance,Chartered Accountant
+86,90,9,8,1,Technology,Software Engineer
+75,73,7,9,5,Technology,Software Engineer
+48,58,9,2,1,Art,Graphic Designer
+82,67,8,9,8,Technology,Network Engineer
+91,52,9,2,6,Finance,Chartered Accountant
+82,83,9,8,1,Technology,Cyber Security Analyst
+98,76,5,4,8,Finance,Chartered Accountant
+95,97,7,9,8,Technology,Cyber Security Analyst
+97,67,7,4,6,Finance,Chartered Accountant
+85,73,7,9,8,Technology,Cyber Security Analyst
+87,66,7,1,8,Finance,Chartered Accountant
+84,65,9,7,4,Technology,Software Engineer
+89,58,9,9,3,Technology,Software Engineer
+62,64,6,1,4,Art,Graphic Designer
+45,76,8,8,6,Art,Graphic Designer
+88,83,9,8,9,Technology,Cyber Security Analyst
+80,52,7,8,8,Technology,Software Engineer
+99,63,8,4,6,Finance,Chartered Accountant
+81,61,8,8,7,Technology,Software Engineer
+45,71,9,9,9,Art,Graphic Designer
+86,80,8,7,7,Research,Data Scientist
+86,76,6,4,9,Creativity,Digital Marketer
+72,93,9,8,9,Technology,Cyber Security Analyst
+72,96,7,8,4,Research,Data Scientist
+88,94,7,8,7,Technology,Software Engineer
+69,73,7,3,9,Art,Graphic Designer
+89,89,9,9,4,Technology,Cyber Security Analyst
+83,83,9,7,9,Technology,Software Engineer
+74,54,9,8,6,Technology,Cyber Security Analyst
+98,99,9,7,1,Technology,Cyber Security Analyst
+88,66,8,5,9,Finance,Chartered Accountant
+84,92,9,8,4,Technology,Software Engineer
+83,88,7,1,9,Finance,Chartered Accountant
+59,97,7,4,9,Creativity,Digital Marketer
+74,51,7,8,5,Technology,Network Engineer
+53,59,6,5,6,Art,Graphic Designer
+86,91,8,5,8,Creativity,Digital Marketer
+81,52,9,4,7,Business,Business Analyst
+84,82,7,7,5,Research,Data Scientist
+96,51,9,8,5,Technology,Network Engineer
+86,50,9,4,7,Finance,Chartered Accountant
+73,57,8,7,2,Technology,Cyber Security Analyst
+89,80,7,5,7,Business,Business Analyst
+87,61,7,7,7,Technology,Software Engineer
+96,53,9,7,4,Technology,Software Engineer
+80,99,7,3,9,Finance,Chartered Accountant
+81,61,9,3,6,Business,Business Analyst
+98,79,8,3,6,Business,Business Analyst
+77,50,7,2,3,Art,Graphic Designer
+97,97,8,7,5,Research,Data Scientist
+82,99,7,7,1,Technology,Software Engineer
+80,74,6,5,6,Finance,Chartered Accountant
+70,53,7,6,8,Creativity,Digital Marketer
+80,94,8,8,1,Research,Data Scientist
+52,63,5,2,4,Art,Graphic Designer
+87,77,8,7,8,Technology,Cyber Security Analyst
+99,97,9,9,2,Technology,Cyber Security Analyst
+85,82,9,4,7,Finance,Chartered Accountant
+92,92,7,5,8,Finance,Chartered Accountant
+84,91,8,1,8,Finance,Chartered Accountant
+96,84,6,5,6,Business,Business Analyst
+89,84,8,7,1,Technology,Cyber Security Analyst
+83,99,7,7,6,Technology,Software Engineer
+88,85,8,5,9,Business,Business Analyst
+90,52,8,8,2,Technology,Software Engineer
+45,62,6,2,6,Art,Graphic Designer
+74,68,7,9,5,Technology,Network Engineer
+92,59,7,1,9,Finance,Chartered Accountant
+90,62,5,4,6,Business,Business Analyst
+91,89,8,9,5,Technology,Software Engineer
+93,60,7,4,8,Business,Business Analyst
+82,89,8,9,8,Technology,Software Engineer
+77,66,8,9,9,Research,Data Scientist
+86,58,8,7,2,Research,Data Scientist
+99,63,9,8,1,Technology,Software Engineer
+67,70,9,7,1,Art,Graphic Designer
+94,50,8,4,8,Business,Business Analyst
+80,76,6,1,7,Business,Business Analyst
+87,99,9,6,9,Creativity,Digital Marketer
+96,76,7,9,1,Technology,Cyber Security Analyst
+94,77,5,5,8,Creativity,Digital Marketer
+70,79,7,9,2,Research,Data Scientist
+74,82,7,8,2,Technology,Network Engineer
+96,79,9,9,1,Technology,Software Engineer
+98,85,7,8,6,Technology,Cyber Security Analyst
+83,74,8,8,4,Research,Data Scientist
+98,69,9,1,8,Finance,Chartered Accountant
+90,76,8,7,7,Technology,Software Engineer
+95,83,5,2,7,Finance,Chartered Accountant
+83,81,7,9,3,Technology,Cyber Security Analyst
+89,90,8,4,6,Business,Business Analyst
+80,91,9,9,3,Technology,Software Engineer
+89,74,9,3,8,Finance,Chartered Accountant
+99,58,8,4,8,Business,Business Analyst
+82,62,7,8,8,Technology,Cyber Security Analyst
+84,63,9,9,1,Technology,Network Engineer
+75,68,9,7,3,Technology,Network Engineer
+93,82,9,7,1,Technology,Software Engineer
+90,68,7,9,6,Technology,Software Engineer
+79,91,9,8,6,Technology,Software Engineer
+93,69,9,9,8,Technology,Software Engineer
+93,97,9,4,7,Business,Business Analyst
+84,80,7,1,7,Business,Business Analyst
+92,82,8,3,6,Finance,Chartered Accountant
+71,74,6,2,8,Art,Graphic Designer
+96,77,8,5,8,Business,Business Analyst
+66,68,9,4,8,Art,Graphic Designer
+91,81,8,5,9,Finance,Chartered Accountant
+72,64,6,3,9,Creativity,Digital Marketer
+66,50,9,6,9,Creativity,Digital Marketer
+84,71,5,2,7,Business,Business Analyst
+95,75,9,8,1,Technology,Software Engineer
+83,61,9,8,1,Research,Data Scientist
+94,81,9,3,9,Finance,Chartered Accountant
+96,71,7,2,9,Business,Business Analyst
+96,70,5,5,9,Creativity,Digital Marketer
+80,66,9,8,4,Technology,Network Engineer
+89,53,9,9,6,Technology,Software Engineer
+88,60,9,8,9,Research,Data Scientist
+98,71,9,4,8,Business,Business Analyst
+79,88,6,3,8,Creativity,Digital Marketer
+86,54,9,8,3,Technology,Network Engineer
+57,58,6,3,7,Art,Graphic Designer
+70,87,9,7,3,Art,Graphic Designer
+78,50,6,2,7,Art,Graphic Designer
+87,56,9,1,8,Finance,Chartered Accountant
+53,88,9,2,4,Art,Graphic Designer
+91,97,8,1,9,Finance,Chartered Accountant
+96,90,7,3,9,Creativity,Digital Marketer
+94,83,5,3,8,Creativity,Digital Marketer
+83,89,8,7,4,Technology,Cyber Security Analyst
+62,98,6,6,8,Creativity,Digital Marketer
+55,99,5,5,9,Creativity,Digital Marketer
+77,69,7,8,5,Research,Data Scientist
+93,91,5,5,6,Finance,Chartered Accountant
+72,50,8,8,8,Research,Data Scientist
+94,71,7,7,3,Technology,Software Engineer
+96,93,7,4,7,Finance,Chartered Accountant
+99,64,7,7,6,Technology,Network Engineer
+75,99,9,9,8,Technology,Software Engineer
+94,83,8,9,9,Research,Data Scientist
+90,58,7,7,3,Technology,Cyber Security Analyst
+81,56,8,8,8,Research,Data Scientist
+83,62,9,5,6,Finance,Chartered Accountant
+98,55,7,7,5,Technology,Network Engineer
+73,78,9,7,5,Research,Data Scientist
+95,57,8,9,5,Technology,Network Engineer
+80,66,8,8,5,Technology,Software Engineer
+80,52,8,4,8,Business,Business Analyst
+79,80,8,7,8,Research,Data Scientist
+75,66,7,6,8,Creativity,Digital Marketer
+91,50,5,4,8,Finance,Chartered Accountant
+88,96,9,8,4,Technology,Cyber Security Analyst
+93,57,7,6,9,Creativity,Digital Marketer
+74,91,8,7,2,Technology,Software Engineer
+79,74,8,8,4,Technology,Network Engineer
+81,50,8,3,8,Finance,Chartered Accountant
+59,61,7,5,7,Art,Graphic Designer
+81,70,9,3,7,Business,Business Analyst
+94,55,8,9,3,Technology,Network Engineer
+86,60,9,9,7,Technology,Software Engineer
+74,61,8,8,5,Technology,Network Engineer
+79,96,9,7,5,Research,Data Scientist
+86,61,7,4,9,Finance,Chartered Accountant
+96,74,9,7,4,Research,Data Scientist
+74,56,9,8,8,Technology,Network Engineer
+95,81,7,3,7,Business,Business Analyst
+85,79,8,1,8,Business,Business Analyst
+71,95,7,7,1,Technology,Network Engineer
+76,83,6,3,9,Creativity,Digital Marketer
+92,77,7,3,9,Business,Business Analyst
+93,75,8,1,9,Finance,Chartered Accountant
+50,85,8,6,9,Creativity,Digital Marketer
+77,51,9,9,1,Technology,Software Engineer
+77,90,7,5,9,Creativity,Digital Marketer
+96,74,6,5,6,Finance,Chartered Accountant
+78,98,8,3,9,Creativity,Digital Marketer
+71,81,7,9,2,Technology,Network Engineer
+95,78,9,1,8,Business,Business Analyst
+92,90,9,2,8,Business,Business Analyst
+71,80,8,7,3,Art,Graphic Designer
+88,86,7,9,8,Technology,Software Engineer
+96,92,6,3,7,Business,Business Analyst
+82,76,6,5,8,Business,Business Analyst
+46,52,7,6,8,Art,Graphic Designer
+41,98,8,3,9,Art,Graphic Designer
+84,81,9,3,8,Finance,Chartered Accountant
+96,54,8,7,2,Technology,Software Engineer
+92,83,7,8,3,Technology,Software Engineer
+82,84,7,8,7,Technology,Cyber Security Analyst
+66,99,7,3,8,Creativity,Digital Marketer
+63,52,6,5,8,Creativity,Digital Marketer
+79,72,9,9,4,Research,Data Scientist
+99,51,8,8,6,Technology,Software Engineer
+81,74,9,6,9,Creativity,Digital Marketer
+96,56,9,1,7,Business,Business Analyst
+73,77,7,9,3,Technology,Software Engineer
+99,77,6,2,6,Finance,Chartered Accountant
+62,81,6,4,3,Art,Graphic Designer
+58,94,6,3,8,Art,Graphic Designer
+67,69,7,7,7,Art,Graphic Designer
+81,59,9,8,3,Research,Data Scientist
+59,67,7,5,6,Art,Graphic Designer
+54,69,5,5,9,Creativity,Digital Marketer
+82,58,9,3,9,Business,Business Analyst
+76,81,8,7,6,Technology,Network Engineer
+97,79,5,5,8,Finance,Chartered Accountant
+88,77,6,2,6,Business,Business Analyst
+90,95,8,8,3,Research,Data Scientist
+79,97,9,6,9,Art,Graphic Designer
+50,52,5,5,9,Creativity,Digital Marketer
+82,73,7,7,7,Technology,Cyber Security Analyst
+98,79,8,9,6,Technology,Network Engineer
+74,51,5,3,9,Art,Graphic Designer

@@ -1,0 +1,10 @@
+Flask
+scikit-learn
+pandas
+numpy
+nltk
+spacy
+PyPDF2
+passlib
+python-dotenv
+supabase

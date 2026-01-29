@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>AI Career Chatbot</h2>
+<p>Ask anything about careers, skills, or the job market.</p>
+
+<div class="row mt-4">
+    <div class="col-md-8 offset-md-2">
+        <div class="card">
+            <div class="card-body" style="height: 400px; display: flex; flex-direction: column;">
+                <div class="chat-history mb-3 p-3 border rounded flex-grow-1"
+                    style="overflow-y: auto; background-color: #f8f9fa;">
+                    <div class="text-center text-muted small">Start the conversation...</div>
+                    {% if response %}
+                    <div class="text-end mb-2">
+                        <span class="badge bg-primary fs-6 text-wrap text-start" style="max-width: 80%;">You: {{
+                            user_message }}</span>
+                    </div>
+                    <div class="text-start mb-2">
+                        <span class="badge bg-success fs-6 text-wrap text-start" style="max-width: 80%;">AI: {{ response
+                            }}</span>
+                    </div>
+                    {% endif %}
+                </div>
+
+                <form method="POST" class="d-flex">
+                    <input type="text" name="message" class="form-control me-2" placeholder="Type your question..."
+                        required>
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4 text-center">
+    <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">Back to Dashboard</a>
+</div>
+{% endblock %}

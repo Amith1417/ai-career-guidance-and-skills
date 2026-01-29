@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Resume Analyzer</h2>
+<p>Upload your resume (PDF) to extract skills and identify gaps.</p>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <form method="POST" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="resume" class="form-label">Upload Resume</label>
+                <input class="form-control" type="file" id="resume" name="resume" accept=".pdf" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Analyze Resume</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
